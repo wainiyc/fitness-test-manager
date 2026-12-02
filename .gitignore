@@ -1,0 +1,41 @@
+# 忽略规则说明
+# 本项目是单文件桌面程序，仓库只放源码与文档，不放构建产物与用户数据。
+
+# ---------- 构建产物 ----------
+# 打包出来的 exe 约 59 MB，是纯构建物，用 src/build.bat 可随时重建
+*.exe
+*.zip
+dist/*
+!dist/README.md
+
+# PyInstaller 中间产物
+build/
+*.spec
+src/build/
+
+# ---------- 用户数据（含真实学生身份证号，绝不入库） ----------
+data/
+src/data/
+导出报表/
+src/导出报表/
+vault.json
+*.db
+*.db-wal
+*.db-shm
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---------- 编辑器与系统 ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- 本地草稿 ----------
+自检结果.txt

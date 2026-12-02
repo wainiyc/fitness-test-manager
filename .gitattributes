@@ -1,0 +1,12 @@
+# 统一禁用行尾转换，保证跨平台逐字节一致
+#
+# 本机 Windows 的 core.autocrlf=true 会让文件在提交时被转成 LF、签出时转回 CRLF，
+# 导致 releases/*/SHA256SUMS.txt 在 Linux / macOS 上校验全部失败。
+# 本项目的源文件本身已是 LF + UTF-8，不需要任何转换。
+* -text
+
+# 二进制文件显式声明（不影响 -text，仅让 diff 更友好）
+*.exe binary
+*.ico binary
+*.png binary
+*.xlsx binary

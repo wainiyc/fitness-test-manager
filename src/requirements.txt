@@ -1,0 +1,9 @@
+# 运行所需依赖（Python 3.9+）
+# 数据库使用标准库 sqlite3，界面使用标准库 tkinter，无需额外安装
+openpyxl>=3.1.0
+matplotlib>=3.7.0
+sqlcipher3_wheels>=0.5.7      # 整库加密（SQLCipher）
+cryptography>=42.0.0          # 密钥包装 / AES-GCM
+
+# 仅打包时需要
+pyinstaller>=6.0
